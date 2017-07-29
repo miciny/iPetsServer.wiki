@@ -1,10 +1,9 @@
 Welcome to the iPetsServer wiki!
 
-# Header 1
-friends
+# Friends 1
 
 
-##朋友圈
+## 朋友圈 2
 
 http://127.0.0.1:8181/friends/circle?uid=1001
 
