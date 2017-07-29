@@ -1,7 +1,7 @@
 Welcome to the iPetsServer wiki!
 
-
-#friends 1
+# Header 1
+friends
 
 
 ##朋友圈
