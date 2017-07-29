@@ -1,4 +1,6 @@
 Welcome to the iPetsServer wiki!
+
+
 #friends
 
 http://127.0.0.1:8181/friends/circle?uid=1001
