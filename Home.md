@@ -2,7 +2,7 @@ Welcome to the iPetsServer wiki!
 
 # AI
 ##### 开始训练
-http://127.0.0.1:8181/mcyAI/start
+http://127.0.0.1:8181/mcyAI/startTraining
 
 # Friends
 ##### 朋友圈
