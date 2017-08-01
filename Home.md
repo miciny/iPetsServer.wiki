@@ -1,5 +1,9 @@
 Welcome to the iPetsServer wiki!
 
+# AI
+##### 开始训练
+http://127.0.0.1:8181/mcyAI/start
+
 # Friends
 ##### 朋友圈
 http://127.0.0.1:8181/friends/circle?uid=1001
