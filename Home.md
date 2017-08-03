@@ -5,6 +5,8 @@ Welcome to the iPetsServer wiki!
 http://127.0.0.1:8181/mcyAI/startTraining
 ##### 设置数据
 http://127.0.0.1:8181/mcyAI/setData
+##### 上传数据（post）
+http://127.0.0.1:8181/mcyAI/uploadData
 
 # Friends
 ##### 朋友圈
