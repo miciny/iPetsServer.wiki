@@ -3,6 +3,7 @@ Welcome to the iPetsServer wiki!
 # AI
 ##### 开始训练
 http://127.0.0.1:8181/v1/mcyAI/startTraining
+http://127.0.0.1:8181/v1/mcyAI/startTraining
 ##### 设置数据
 http://127.0.0.1:8181/v1/mcyAI/setData
 ##### 上传数据（post）
