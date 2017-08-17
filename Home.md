@@ -21,6 +21,8 @@ http://127.0.0.1:8181/v1/friends/list?uid=1001
 http://127.0.0.1:8181/v1/register?nickname=micle&name=米可&pw=miciny
 ##### 获取用户信息
 http://127.0.0.1:8181/v1/userinfo?uid=1001
+##### 用户登录token
+http://127.0.0.1:8181/v1/login/token?username=15201114041&pw=miciny
 
 
 # Index
