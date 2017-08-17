@@ -24,6 +24,6 @@ http://127.0.0.1:8181/v1/userinfo?uid=1001
 
 
 # Index
-http://127.0.0.1:8181/v1/mcy
+http://127.0.0.1:8181/v1/index/1001
 
 http://127.0.0.1:8181/v1/index
