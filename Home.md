@@ -25,13 +25,13 @@ http://127.0.0.1:8181/v1/userinfo?uid=1001
 http://127.0.0.1:8181/v1/login/token?username=15201114041&pw=miciny
 
 # Web
-http://127.0.0.1:8181/v1/cors/index
+http://127.0.0.1:8181/v1/web/
 
-http://127.0.0.1:8181/v1/nocsrf
+http://127.0.0.1:8181/v1/web/nocsrf
 
-http://127.0.0.1:8181/v1/withcsrf
+http://127.0.0.1:8181/v1/web/withcsrf
 
-http://127.0.0.1:8181/v1/cors
+http://127.0.0.1:8181/v1/web/cors
 
 # Index
 http://127.0.0.1:8181/v1/index/1001
