@@ -34,6 +34,6 @@ http://127.0.0.1:8181/web/withcsrf
 http://127.0.0.1:8181/web/cors
 
 # Index
-http://127.0.0.1:8181/web/index/1001
+http://127.0.0.1:8181/web/
 
 http://127.0.0.1:8181/web/index
