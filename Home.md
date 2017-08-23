@@ -28,10 +28,10 @@ http://127.0.0.1:8181/api/v1/login/token?username=15201114041&pw=miciny
 http://127.0.0.1:8181/web/sessionIndex
 
 # Web login
-http://127.0.0.1:8181/web/auth/
+http://127.0.0.1:8181/web/auth
 
 
 # Index
-http://127.0.0.1:8181/web
+http://127.0.0.1:8181/web/
 
 http://127.0.0.1:8181/web/index
