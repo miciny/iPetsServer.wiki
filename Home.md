@@ -24,14 +24,12 @@ http://127.0.0.1:8181/api/v1/userinfo?uid=1001
 ##### 用户登录token
 http://127.0.0.1:8181/api/v1/login/token?username=15201114041&pw=miciny
 
-# Web
+# Web Session
 http://127.0.0.1:8181/web/sessionIndex
 
-http://127.0.0.1:8181/web/nocsrf
+# Web login
+http://127.0.0.1:8181/web/auth/
 
-http://127.0.0.1:8181/web/withcsrf
-
-http://127.0.0.1:8181/web/cors
 
 # Index
 http://127.0.0.1:8181/web/
