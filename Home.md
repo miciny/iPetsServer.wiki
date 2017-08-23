@@ -32,6 +32,6 @@ http://127.0.0.1:8181/web/auth/
 
 
 # Index
-http://127.0.0.1:8181/web/
+http://127.0.0.1:8181/web
 
 http://127.0.0.1:8181/web/index
